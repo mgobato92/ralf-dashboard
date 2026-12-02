@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T17:01:48.557Z",
+  "generatedAt": "2026-12-02T17:00:05.255Z",
   "summary": {
-    "totalRuns": 8810,
-    "runsToday": 10,
+    "totalRuns": 8866,
+    "runsToday": 36,
     "uptime": 89.2,
     "activeAgents": 23,
     "totalFailures": 953,
-    "lastActivityIso": "2026-12-01T17:01:48.000Z"
+    "lastActivityIso": "2026-12-02T17:00:04.000Z"
   },
   "agents": [
     {
@@ -36,13 +36,13 @@
       "category": "core",
       "schedule": "Continuous health check",
       "description": "Supervises auth/session health so the scheduled routines keep firing. Raises an alert when credentials need attention.",
-      "runs": 157,
+      "runs": 158,
       "runsToday": 1,
       "successRate": 100,
       "failures": 0,
       "status": "ok",
-      "lastStartIso": "2026-12-01T10:33:48.000Z",
-      "lastEndIso": "2026-12-01T10:33:52.000Z",
+      "lastStartIso": "2026-12-02T10:42:27.000Z",
+      "lastEndIso": "2026-12-02T10:59:59.000Z",
       "lastExit": null
     },
     {
@@ -72,13 +72,13 @@
       "category": "daily",
       "schedule": "Hourly :13 (8a–6p)",
       "description": "Prepares a brief ahead of each upcoming meeting: who, context, recent threads, and what to land.",
-      "runs": 4613,
-      "runsToday": 2,
+      "runs": 4645,
+      "runsToday": 20,
       "successRate": 92,
       "failures": 357,
-      "status": "ok",
-      "lastStartIso": "2026-12-01T13:45:02.000Z",
-      "lastEndIso": "2026-12-01T13:45:19.000Z",
+      "status": "running",
+      "lastStartIso": "2026-12-02T17:00:04.000Z",
+      "lastEndIso": "2026-12-02T16:45:22.000Z",
       "lastExit": 0
     },
     {
@@ -90,13 +90,13 @@
       "category": "daily",
       "schedule": "Hourly :43 (8a–6p)",
       "description": "Processes the last meeting: notes, decisions, and new action items into the Action Items DB.",
-      "runs": 1514,
-      "runsToday": 1,
+      "runs": 1523,
+      "runsToday": 6,
       "successRate": 82,
       "failures": 269,
       "status": "ok",
-      "lastStartIso": "2026-12-01T13:43:05.000Z",
-      "lastEndIso": "2026-12-01T13:43:32.000Z",
+      "lastStartIso": "2026-12-02T16:43:05.000Z",
+      "lastEndIso": "2026-12-02T16:43:22.000Z",
       "lastExit": 0
     },
     {
@@ -108,13 +108,13 @@
       "category": "daily",
       "schedule": "Follows each post-meeting run",
       "description": "Second pass after post-meeting to chase loose ends and confirm captured items.",
-      "runs": 1227,
-      "runsToday": 1,
+      "runs": 1235,
+      "runsToday": 5,
       "successRate": 94,
       "failures": 73,
       "status": "ok",
-      "lastStartIso": "2026-12-01T13:53:04.000Z",
-      "lastEndIso": "2026-12-01T13:53:21.000Z",
+      "lastStartIso": "2026-12-02T16:53:05.000Z",
+      "lastEndIso": "2026-12-02T16:53:17.000Z",
       "lastExit": 0
     },
     {
@@ -126,13 +126,13 @@
       "category": "daily",
       "schedule": "Weekdays 17:57 BRT",
       "description": "Wraps the day: what got done, what slipped, and what's queued for tomorrow.",
-      "runs": 156,
+      "runs": 157,
       "runsToday": 0,
       "successRate": 76,
       "failures": 37,
       "status": "ok",
-      "lastStartIso": "2026-11-27T17:57:05.000Z",
-      "lastEndIso": "2026-11-27T17:59:36.000Z",
+      "lastStartIso": "2026-12-01T20:57:01.000Z",
+      "lastEndIso": "2026-12-01T20:59:14.000Z",
       "lastExit": 0
     },
     {
@@ -162,13 +162,13 @@
       "category": "periodic",
       "schedule": "Recurring",
       "description": "Tracks fund relationships and surfaces follow-ups that are due.",
-      "runs": 172,
-      "runsToday": 0,
+      "runs": 173,
+      "runsToday": 1,
       "successRate": 86,
       "failures": 24,
       "status": "ok",
-      "lastStartIso": "2026-11-30T13:06:39.000Z",
-      "lastEndIso": "2026-11-30T13:06:58.000Z",
+      "lastStartIso": "2026-12-02T13:17:26.000Z",
+      "lastEndIso": "2026-12-02T13:21:55.000Z",
       "lastExit": 0
     },
     {
@@ -180,13 +180,13 @@
       "category": "periodic",
       "schedule": "Follows weekly cleanup",
       "description": "Confirms the weekly to-do cleanup landed and de-dupes any stragglers.",
-      "runs": 324,
-      "runsToday": 0,
+      "runs": 326,
+      "runsToday": 1,
       "successRate": 86,
       "failures": 46,
       "status": "ok",
-      "lastStartIso": "2026-11-30T13:13:04.000Z",
-      "lastEndIso": "2026-11-30T13:13:35.000Z",
+      "lastStartIso": "2026-12-02T13:17:26.000Z",
+      "lastEndIso": "2026-12-02T13:22:06.000Z",
       "lastExit": 0
     },
     {
@@ -253,7 +253,7 @@
       "schedule": "1st of month 9:03 BRT",
       "description": "Monthly pass over active projects and their status.",
       "runs": 8,
-      "runsToday": 1,
+      "runsToday": 0,
       "successRate": 63,
       "failures": 3,
       "status": "ok",
@@ -270,13 +270,13 @@
       "category": "periodic",
       "schedule": "Monthly",
       "description": "Surfaces people in the network who are due for a touchpoint.",
-      "runs": 135,
-      "runsToday": 0,
-      "successRate": 87,
+      "runs": 136,
+      "runsToday": 1,
+      "successRate": 88,
       "failures": 17,
       "status": "ok",
-      "lastStartIso": "2026-11-30T13:08:05.000Z",
-      "lastEndIso": "2026-11-30T13:08:17.000Z",
+      "lastStartIso": "2026-12-02T13:17:26.000Z",
+      "lastEndIso": "2026-12-02T13:21:55.000Z",
       "lastExit": 0
     },
     {
@@ -289,7 +289,7 @@
       "schedule": "Monthly",
       "description": "Monthly review of fund relationships and commitments.",
       "runs": 7,
-      "runsToday": 1,
+      "runsToday": 0,
       "successRate": 71,
       "failures": 2,
       "status": "ok",
@@ -462,484 +462,484 @@
   ],
   "feed": [
     {
-      "iso": "2026-12-01T17:01:48.000Z",
-      "date": "2026-12-01",
-      "time": "14:01:48",
+      "iso": "2026-12-02T17:00:04.000Z",
+      "date": "2026-12-02",
+      "time": "14:00:04",
+      "kind": "START",
+      "agent": "pre-meeting",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-02T17:00:04.000Z",
+      "date": "2026-12-02",
+      "time": "14:00:04",
       "kind": "START",
       "agent": "dashboard-refresh",
       "exit": null
     },
     {
-      "iso": "2026-12-01T13:53:21.000Z",
-      "date": "2026-12-01",
-      "time": "10:53:21",
+      "iso": "2026-12-02T16:53:17.000Z",
+      "date": "2026-12-02",
+      "time": "13:53:17",
       "kind": "END",
       "agent": "post-meeting-followup",
       "exit": 0
     },
     {
-      "iso": "2026-12-01T13:53:04.000Z",
-      "date": "2026-12-01",
-      "time": "10:53:04",
+      "iso": "2026-12-02T16:53:05.000Z",
+      "date": "2026-12-02",
+      "time": "13:53:05",
       "kind": "START",
       "agent": "post-meeting-followup",
       "exit": null
     },
     {
-      "iso": "2026-12-01T13:45:19.000Z",
-      "date": "2026-12-01",
-      "time": "10:45:19",
+      "iso": "2026-12-02T16:45:22.000Z",
+      "date": "2026-12-02",
+      "time": "13:45:22",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-12-01T13:45:02.000Z",
-      "date": "2026-12-01",
-      "time": "10:45:02",
+      "iso": "2026-12-02T16:45:04.000Z",
+      "date": "2026-12-02",
+      "time": "13:45:04",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-12-01T13:43:32.000Z",
-      "date": "2026-12-01",
-      "time": "10:43:32",
+      "iso": "2026-12-02T16:43:22.000Z",
+      "date": "2026-12-02",
+      "time": "13:43:22",
       "kind": "END",
       "agent": "post-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-12-01T13:43:05.000Z",
-      "date": "2026-12-01",
-      "time": "10:43:05",
+      "iso": "2026-12-02T16:43:05.000Z",
+      "date": "2026-12-02",
+      "time": "13:43:05",
       "kind": "START",
       "agent": "post-meeting",
       "exit": null
     },
     {
-      "iso": "2026-12-01T13:34:09.000Z",
-      "date": "2026-12-01",
-      "time": "10:34:09",
-      "kind": "END",
-      "agent": "monthly-network-review",
-      "exit": 0
-    },
-    {
-      "iso": "2026-12-01T13:32:52.000Z",
-      "date": "2026-12-01",
-      "time": "10:32:52",
-      "kind": "END",
-      "agent": "monthly-control-room",
-      "exit": 0
-    },
-    {
-      "iso": "2026-12-01T13:32:47.000Z",
-      "date": "2026-12-01",
-      "time": "10:32:47",
-      "kind": "END",
-      "agent": "monthly-funds-review",
-      "exit": 0
-    },
-    {
-      "iso": "2026-12-01T13:32:27.000Z",
-      "date": "2026-12-01",
-      "time": "10:32:27",
-      "kind": "END",
-      "agent": "monthly-project-review",
-      "exit": 0
-    },
-    {
-      "iso": "2026-12-01T13:31:32.000Z",
-      "date": "2026-12-01",
-      "time": "10:31:32",
+      "iso": "2026-12-02T16:30:23.000Z",
+      "date": "2026-12-02",
+      "time": "13:30:23",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-12-01T13:31:15.000Z",
-      "date": "2026-12-01",
-      "time": "10:31:15",
-      "kind": "START",
-      "agent": "monthly-project-review",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-01T13:31:15.000Z",
-      "date": "2026-12-01",
-      "time": "10:31:15",
-      "kind": "START",
-      "agent": "monthly-network-review",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-01T13:31:14.000Z",
-      "date": "2026-12-01",
-      "time": "10:31:14",
-      "kind": "START",
-      "agent": "monthly-funds-review",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-01T13:31:14.000Z",
-      "date": "2026-12-01",
-      "time": "10:31:14",
-      "kind": "START",
-      "agent": "monthly-control-room",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-01T13:31:12.000Z",
-      "date": "2026-12-01",
-      "time": "10:31:12",
+      "iso": "2026-12-02T16:30:05.000Z",
+      "date": "2026-12-02",
+      "time": "13:30:05",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-12-01T10:33:52.000Z",
-      "date": "2026-12-01",
-      "time": "07:33:52",
+      "iso": "2026-12-02T16:15:25.000Z",
+      "date": "2026-12-02",
+      "time": "13:15:25",
       "kind": "END",
-      "agent": "auth-watchdog",
-      "exit": null
+      "agent": "pre-meeting",
+      "exit": 0
     },
     {
-      "iso": "2026-12-01T10:33:48.000Z",
-      "date": "2026-12-01",
-      "time": "07:33:48",
+      "iso": "2026-12-02T16:15:02.000Z",
+      "date": "2026-12-02",
+      "time": "13:15:02",
       "kind": "START",
-      "agent": "auth-watchdog",
+      "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T22:02:13.000Z",
-      "date": "2026-11-30",
-      "time": "19:02:13",
+      "iso": "2026-12-02T16:00:22.000Z",
+      "date": "2026-12-02",
+      "time": "13:00:22",
+      "kind": "END",
+      "agent": "pre-meeting",
+      "exit": 0
+    },
+    {
+      "iso": "2026-12-02T16:00:05.000Z",
+      "date": "2026-12-02",
+      "time": "13:00:05",
+      "kind": "START",
+      "agent": "pre-meeting",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-02T15:56:10.000Z",
+      "date": "2026-12-02",
+      "time": "12:56:10",
+      "kind": "END",
+      "agent": "pre-meeting",
+      "exit": 0
+    },
+    {
+      "iso": "2026-12-02T15:55:44.000Z",
+      "date": "2026-12-02",
+      "time": "12:55:44",
       "kind": "END",
       "agent": "post-meeting",
-      "exit": 142
-    },
-    {
-      "iso": "2026-11-30T20:43:02.000Z",
-      "date": "2026-11-30",
-      "time": "17:43:02",
-      "kind": "START",
-      "agent": "post-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-11-30T20:15:22.000Z",
-      "date": "2026-11-30",
-      "time": "17:15:22",
-      "kind": "END",
-      "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T20:15:05.000Z",
-      "date": "2026-11-30",
-      "time": "17:15:05",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-11-30T20:00:19.000Z",
-      "date": "2026-11-30",
-      "time": "17:00:19",
-      "kind": "END",
-      "agent": "pre-meeting",
-      "exit": 0
-    },
-    {
-      "iso": "2026-11-30T20:00:02.000Z",
-      "date": "2026-11-30",
-      "time": "17:00:02",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-11-30T19:53:19.000Z",
-      "date": "2026-11-30",
-      "time": "16:53:19",
+      "iso": "2026-12-02T15:55:38.000Z",
+      "date": "2026-12-02",
+      "time": "12:55:38",
       "kind": "END",
       "agent": "post-meeting-followup",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T19:53:06.000Z",
-      "date": "2026-11-30",
-      "time": "16:53:06",
+      "iso": "2026-12-02T15:55:26.000Z",
+      "date": "2026-12-02",
+      "time": "12:55:26",
+      "kind": "START",
+      "agent": "pre-meeting",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-02T15:55:26.000Z",
+      "date": "2026-12-02",
+      "time": "12:55:26",
       "kind": "START",
       "agent": "post-meeting-followup",
       "exit": null
     },
     {
-      "iso": "2026-11-30T19:46:00.000Z",
-      "date": "2026-11-30",
-      "time": "16:46:00",
-      "kind": "END",
-      "agent": "pre-meeting",
-      "exit": 0
-    },
-    {
-      "iso": "2026-11-30T19:45:03.000Z",
-      "date": "2026-11-30",
-      "time": "16:45:03",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-11-30T19:44:08.000Z",
-      "date": "2026-11-30",
-      "time": "16:44:08",
-      "kind": "END",
-      "agent": "post-meeting",
-      "exit": 0
-    },
-    {
-      "iso": "2026-11-30T19:43:00.000Z",
-      "date": "2026-11-30",
-      "time": "16:43:00",
+      "iso": "2026-12-02T15:55:26.000Z",
+      "date": "2026-12-02",
+      "time": "12:55:26",
       "kind": "START",
       "agent": "post-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T19:30:22.000Z",
-      "date": "2026-11-30",
-      "time": "16:30:22",
+      "iso": "2026-12-02T14:55:52.000Z",
+      "date": "2026-12-02",
+      "time": "11:55:52",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T19:30:05.000Z",
-      "date": "2026-11-30",
-      "time": "16:30:05",
+      "iso": "2026-12-02T14:55:37.000Z",
+      "date": "2026-12-02",
+      "time": "11:55:37",
+      "kind": "END",
+      "agent": "post-meeting",
+      "exit": 0
+    },
+    {
+      "iso": "2026-12-02T14:44:26.000Z",
+      "date": "2026-12-02",
+      "time": "11:44:26",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T19:15:21.000Z",
-      "date": "2026-11-30",
-      "time": "16:15:21",
+      "iso": "2026-12-02T14:44:26.000Z",
+      "date": "2026-12-02",
+      "time": "11:44:26",
+      "kind": "START",
+      "agent": "post-meeting",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-02T14:23:19.000Z",
+      "date": "2026-12-02",
+      "time": "11:23:19",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T19:15:04.000Z",
-      "date": "2026-11-30",
-      "time": "16:15:04",
+      "iso": "2026-12-02T14:23:02.000Z",
+      "date": "2026-12-02",
+      "time": "11:23:02",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T19:00:22.000Z",
-      "date": "2026-11-30",
-      "time": "16:00:22",
+      "iso": "2026-12-02T14:05:24.000Z",
+      "date": "2026-12-02",
+      "time": "11:05:24",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T19:00:05.000Z",
-      "date": "2026-11-30",
-      "time": "16:00:05",
+      "iso": "2026-12-02T14:05:01.000Z",
+      "date": "2026-12-02",
+      "time": "11:05:01",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T18:53:16.000Z",
-      "date": "2026-11-30",
-      "time": "15:53:16",
+      "iso": "2026-12-02T13:53:16.000Z",
+      "date": "2026-12-02",
+      "time": "10:53:16",
       "kind": "END",
       "agent": "post-meeting-followup",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T18:53:05.000Z",
-      "date": "2026-11-30",
-      "time": "15:53:05",
+      "iso": "2026-12-02T13:53:05.000Z",
+      "date": "2026-12-02",
+      "time": "10:53:05",
       "kind": "START",
       "agent": "post-meeting-followup",
       "exit": null
     },
     {
-      "iso": "2026-11-30T18:45:22.000Z",
-      "date": "2026-11-30",
-      "time": "15:45:22",
+      "iso": "2026-12-02T13:53:03.000Z",
+      "date": "2026-12-02",
+      "time": "10:53:03",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T18:45:00.000Z",
-      "date": "2026-11-30",
-      "time": "15:45:00",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-11-30T18:44:41.000Z",
-      "date": "2026-11-30",
-      "time": "15:44:41",
+      "iso": "2026-12-02T13:52:52.000Z",
+      "date": "2026-12-02",
+      "time": "10:52:52",
       "kind": "END",
       "agent": "post-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T18:43:03.000Z",
-      "date": "2026-11-30",
-      "time": "15:43:03",
+      "iso": "2026-12-02T13:52:35.000Z",
+      "date": "2026-12-02",
+      "time": "10:52:35",
+      "kind": "START",
+      "agent": "pre-meeting",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-02T13:52:35.000Z",
+      "date": "2026-12-02",
+      "time": "10:52:35",
       "kind": "START",
       "agent": "post-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T18:30:45.000Z",
-      "date": "2026-11-30",
-      "time": "15:30:45",
+      "iso": "2026-12-02T13:32:34.000Z",
+      "date": "2026-12-02",
+      "time": "10:32:34",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T18:30:03.000Z",
-      "date": "2026-11-30",
-      "time": "15:30:03",
+      "iso": "2026-12-02T13:32:12.000Z",
+      "date": "2026-12-02",
+      "time": "10:32:12",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T18:15:31.000Z",
-      "date": "2026-11-30",
-      "time": "15:15:31",
+      "iso": "2026-12-02T13:22:06.000Z",
+      "date": "2026-12-02",
+      "time": "10:22:06",
+      "kind": "END",
+      "agent": "todo-cleanup-followup",
+      "exit": 0
+    },
+    {
+      "iso": "2026-12-02T13:21:56.000Z",
+      "date": "2026-12-02",
+      "time": "10:21:56",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T18:15:04.000Z",
-      "date": "2026-11-30",
-      "time": "15:15:04",
+      "iso": "2026-12-02T13:21:55.000Z",
+      "date": "2026-12-02",
+      "time": "10:21:55",
+      "kind": "END",
+      "agent": "monthly-network-followup",
+      "exit": 0
+    },
+    {
+      "iso": "2026-12-02T13:21:55.000Z",
+      "date": "2026-12-02",
+      "time": "10:21:55",
+      "kind": "END",
+      "agent": "funds-followup",
+      "exit": 0
+    },
+    {
+      "iso": "2026-12-02T13:17:26.000Z",
+      "date": "2026-12-02",
+      "time": "10:17:26",
+      "kind": "START",
+      "agent": "monthly-network-followup",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-02T13:17:26.000Z",
+      "date": "2026-12-02",
+      "time": "10:17:26",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T18:00:47.000Z",
-      "date": "2026-11-30",
-      "time": "15:00:47",
+      "iso": "2026-12-02T13:17:26.000Z",
+      "date": "2026-12-02",
+      "time": "10:17:26",
+      "kind": "START",
+      "agent": "funds-followup",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-02T13:17:26.000Z",
+      "date": "2026-12-02",
+      "time": "10:17:26",
+      "kind": "START",
+      "agent": "todo-cleanup-followup",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-02T13:00:47.000Z",
+      "date": "2026-12-02",
+      "time": "10:00:47",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T18:00:05.000Z",
-      "date": "2026-11-30",
-      "time": "15:00:05",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-11-30T17:53:11.000Z",
-      "date": "2026-11-30",
-      "time": "14:53:11",
+      "iso": "2026-12-02T13:00:35.000Z",
+      "date": "2026-12-02",
+      "time": "10:00:35",
       "kind": "END",
       "agent": "post-meeting-followup",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T17:53:00.000Z",
-      "date": "2026-11-30",
-      "time": "14:53:00",
+      "iso": "2026-12-02T13:00:24.000Z",
+      "date": "2026-12-02",
+      "time": "10:00:24",
       "kind": "START",
       "agent": "post-meeting-followup",
       "exit": null
     },
     {
-      "iso": "2026-11-30T17:45:17.000Z",
-      "date": "2026-11-30",
-      "time": "14:45:17",
-      "kind": "END",
-      "agent": "pre-meeting",
-      "exit": 0
-    },
-    {
-      "iso": "2026-11-30T17:45:00.000Z",
-      "date": "2026-11-30",
-      "time": "14:45:00",
+      "iso": "2026-12-02T13:00:24.000Z",
+      "date": "2026-12-02",
+      "time": "10:00:24",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T17:44:16.000Z",
-      "date": "2026-11-30",
-      "time": "14:44:16",
+      "iso": "2026-12-02T12:45:23.000Z",
+      "date": "2026-12-02",
+      "time": "09:45:23",
+      "kind": "END",
+      "agent": "pre-meeting",
+      "exit": 0
+    },
+    {
+      "iso": "2026-12-02T12:45:01.000Z",
+      "date": "2026-12-02",
+      "time": "09:45:01",
+      "kind": "START",
+      "agent": "pre-meeting",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-02T12:43:22.000Z",
+      "date": "2026-12-02",
+      "time": "09:43:22",
       "kind": "END",
       "agent": "post-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T17:43:03.000Z",
-      "date": "2026-11-30",
-      "time": "14:43:03",
+      "iso": "2026-12-02T12:43:00.000Z",
+      "date": "2026-12-02",
+      "time": "09:43:00",
       "kind": "START",
       "agent": "post-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T17:30:22.000Z",
-      "date": "2026-11-30",
-      "time": "14:30:22",
+      "iso": "2026-12-02T12:30:24.000Z",
+      "date": "2026-12-02",
+      "time": "09:30:24",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T17:30:04.000Z",
-      "date": "2026-11-30",
-      "time": "14:30:04",
+      "iso": "2026-12-02T12:30:01.000Z",
+      "date": "2026-12-02",
+      "time": "09:30:01",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T17:15:19.000Z",
-      "date": "2026-11-30",
-      "time": "14:15:19",
+      "iso": "2026-12-02T12:15:21.000Z",
+      "date": "2026-12-02",
+      "time": "09:15:21",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
     },
     {
-      "iso": "2026-11-30T17:15:02.000Z",
-      "date": "2026-11-30",
-      "time": "14:15:02",
+      "iso": "2026-12-02T12:15:04.000Z",
+      "date": "2026-12-02",
+      "time": "09:15:04",
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
     },
     {
-      "iso": "2026-11-30T17:00:52.000Z",
-      "date": "2026-11-30",
-      "time": "14:00:52",
+      "iso": "2026-12-02T12:00:28.000Z",
+      "date": "2026-12-02",
+      "time": "09:00:28",
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
+    },
+    {
+      "iso": "2026-12-02T12:00:12.000Z",
+      "date": "2026-12-02",
+      "time": "09:00:12",
+      "kind": "END",
+      "agent": "post-meeting",
+      "exit": 0
+    },
+    {
+      "iso": "2026-12-02T11:59:59.000Z",
+      "date": "2026-12-02",
+      "time": "08:59:59",
+      "kind": "END",
+      "agent": "post-meeting-followup",
+      "exit": 0
+    },
+    {
+      "iso": "2026-12-02T11:59:47.000Z",
+      "date": "2026-12-02",
+      "time": "08:59:47",
+      "kind": "START",
+      "agent": "post-meeting-followup",
+      "exit": null
     }
   ],
   "heatmap": [
@@ -1012,10 +1012,10 @@
       134,
       155,
       142,
-      135,
-      150,
-      160,
-      9,
+      141,
+      157,
+      166,
+      10,
       0,
       0,
       0,
@@ -1029,14 +1029,14 @@
       4,
       4,
       10,
-      45,
-      94,
-      115,
-      169,
-      139,
-      121,
-      104,
-      154,
+      46,
+      100,
+      119,
+      179,
+      143,
+      124,
+      110,
+      156,
       131,
       127,
       154,
