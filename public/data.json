@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T17:01:31.175Z",
+  "generatedAt": "2026-12-13T17:04:41.406Z",
   "summary": {
-    "totalRuns": 9220,
+    "totalRuns": 9221,
     "runsToday": 1,
     "uptime": 89.6,
     "activeAgents": 23,
     "totalFailures": 954,
-    "lastActivityIso": "2026-12-12T17:01:30.000Z"
+    "lastActivityIso": "2026-12-13T17:04:37.000Z"
   },
   "agents": [
     {
@@ -461,6 +461,22 @@
     }
   ],
   "feed": [
+    {
+      "iso": "2026-12-13T17:04:37.000Z",
+      "date": "2026-12-13",
+      "time": "14:04:37",
+      "kind": "START",
+      "agent": "dashboard-refresh",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-12T17:01:33.000Z",
+      "date": "2026-12-12",
+      "time": "14:01:33",
+      "kind": "END",
+      "agent": "dashboard-refresh",
+      "exit": 0
+    },
     {
       "iso": "2026-12-12T17:01:30.000Z",
       "date": "2026-12-12",
@@ -924,22 +940,6 @@
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
-    },
-    {
-      "iso": "2026-12-11T14:15:02.000Z",
-      "date": "2026-12-11",
-      "time": "11:15:02",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-11T14:02:42.000Z",
-      "date": "2026-12-11",
-      "time": "11:02:42",
-      "kind": "END",
-      "agent": "pre-meeting",
-      "exit": 0
     }
   ],
   "heatmap": [
@@ -958,7 +958,7 @@
       2,
       1,
       0,
-      23,
+      24,
       1,
       1,
       24,
