@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T17:00:05.769Z",
+  "generatedAt": "2026-12-20T17:09:41.396Z",
   "summary": {
-    "totalRuns": 9453,
-    "runsToday": 3,
+    "totalRuns": 9454,
+    "runsToday": 1,
     "uptime": 89.9,
     "activeAgents": 23,
     "totalFailures": 955,
-    "lastActivityIso": "2026-12-19T17:00:05.000Z"
+    "lastActivityIso": "2026-12-20T17:09:37.000Z"
   },
   "agents": [
     {
@@ -163,7 +163,7 @@
       "schedule": "Recurring",
       "description": "Tracks fund relationships and surfaces follow-ups that are due.",
       "runs": 183,
-      "runsToday": 1,
+      "runsToday": 0,
       "successRate": 87,
       "failures": 24,
       "status": "ok",
@@ -271,7 +271,7 @@
       "schedule": "Monthly",
       "description": "Surfaces people in the network who are due for a touchpoint.",
       "runs": 146,
-      "runsToday": 1,
+      "runsToday": 0,
       "successRate": 88,
       "failures": 17,
       "status": "ok",
@@ -461,6 +461,22 @@
     }
   ],
   "feed": [
+    {
+      "iso": "2026-12-20T17:09:37.000Z",
+      "date": "2026-12-20",
+      "time": "14:09:37",
+      "kind": "START",
+      "agent": "dashboard-refresh",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-19T17:00:08.000Z",
+      "date": "2026-12-19",
+      "time": "14:00:08",
+      "kind": "END",
+      "agent": "dashboard-refresh",
+      "exit": 0
+    },
     {
       "iso": "2026-12-19T17:00:05.000Z",
       "date": "2026-12-19",
@@ -924,22 +940,6 @@
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
-    },
-    {
-      "iso": "2026-12-18T13:45:05.000Z",
-      "date": "2026-12-18",
-      "time": "10:45:05",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-18T13:43:28.000Z",
-      "date": "2026-12-18",
-      "time": "10:43:28",
-      "kind": "END",
-      "agent": "post-meeting",
-      "exit": 0
     }
   ],
   "heatmap": [
@@ -958,7 +958,7 @@
       2,
       1,
       0,
-      24,
+      25,
       1,
       1,
       24,
