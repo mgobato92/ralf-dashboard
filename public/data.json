@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T17:01:37.508Z",
+  "generatedAt": "2026-12-26T17:03:28.207Z",
   "summary": {
-    "totalRuns": 9611,
-    "runsToday": 2,
+    "totalRuns": 9612,
+    "runsToday": 1,
     "uptime": 90,
     "activeAgents": 23,
     "totalFailures": 956,
-    "lastActivityIso": "2026-12-25T17:01:36.000Z"
+    "lastActivityIso": "2026-12-26T17:03:27.000Z"
   },
   "agents": [
     {
@@ -37,7 +37,7 @@
       "schedule": "Continuous health check",
       "description": "Supervises auth/session health so the scheduled routines keep firing. Raises an alert when credentials need attention.",
       "runs": 175,
-      "runsToday": 1,
+      "runsToday": 0,
       "successRate": 100,
       "failures": 0,
       "status": "ok",
@@ -461,6 +461,22 @@
     }
   ],
   "feed": [
+    {
+      "iso": "2026-12-26T17:03:27.000Z",
+      "date": "2026-12-26",
+      "time": "14:03:27",
+      "kind": "START",
+      "agent": "dashboard-refresh",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-25T17:01:40.000Z",
+      "date": "2026-12-25",
+      "time": "14:01:40",
+      "kind": "END",
+      "agent": "dashboard-refresh",
+      "exit": 0
+    },
     {
       "iso": "2026-12-25T17:01:36.000Z",
       "date": "2026-12-25",
@@ -924,22 +940,6 @@
       "kind": "START",
       "agent": "pre-meeting",
       "exit": null
-    },
-    {
-      "iso": "2026-12-23T13:45:52.000Z",
-      "date": "2026-12-23",
-      "time": "10:45:52",
-      "kind": "START",
-      "agent": "post-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-23T13:30:45.000Z",
-      "date": "2026-12-23",
-      "time": "10:30:45",
-      "kind": "END",
-      "agent": "pre-meeting",
-      "exit": 0
     }
   ],
   "heatmap": [
@@ -1114,7 +1114,7 @@
       0,
       0,
       0,
-      25,
+      26,
       4,
       0,
       0,
