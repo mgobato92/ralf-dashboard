@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T17:03:28.207Z",
+  "generatedAt": "2026-12-27T17:00:00.568Z",
   "summary": {
-    "totalRuns": 9612,
+    "totalRuns": 9616,
     "runsToday": 1,
     "uptime": 90,
     "activeAgents": 23,
-    "totalFailures": 956,
-    "lastActivityIso": "2026-12-26T17:03:27.000Z"
+    "totalFailures": 959,
+    "lastActivityIso": "2026-12-27T17:00:00.000Z"
   },
   "agents": [
     {
@@ -180,14 +180,14 @@
       "category": "periodic",
       "schedule": "Follows weekly cleanup",
       "description": "Confirms the weekly to-do cleanup landed and de-dupes any stragglers.",
-      "runs": 348,
+      "runs": 349,
       "runsToday": 0,
-      "successRate": 87,
-      "failures": 46,
-      "status": "ok",
-      "lastStartIso": "2026-12-22T21:13:05.000Z",
-      "lastEndIso": "2026-12-22T21:13:32.000Z",
-      "lastExit": 0
+      "successRate": 86,
+      "failures": 47,
+      "status": "error",
+      "lastStartIso": "2026-12-26T21:15:51.000Z",
+      "lastEndIso": "2026-12-26T21:47:29.000Z",
+      "lastExit": 1
     },
     {
       "id": "weekly-todo-cleanup",
@@ -198,14 +198,14 @@
       "category": "periodic",
       "schedule": "Fri 17:03 BRT",
       "description": "De-dupes and closes stale action items; keeps the Action Items DB honest.",
-      "runs": 35,
+      "runs": 36,
       "runsToday": 0,
-      "successRate": 80,
-      "failures": 7,
-      "status": "ok",
-      "lastStartIso": "2026-12-18T20:57:54.000Z",
-      "lastEndIso": "2026-12-18T20:59:27.000Z",
-      "lastExit": 0
+      "successRate": 78,
+      "failures": 8,
+      "status": "error",
+      "lastStartIso": "2026-12-26T21:31:25.000Z",
+      "lastEndIso": "2026-12-26T21:47:30.000Z",
+      "lastExit": 1
     },
     {
       "id": "weekly-projects-refresh",
@@ -216,14 +216,14 @@
       "category": "periodic",
       "schedule": "Fri 16:33 BRT",
       "description": "Refreshes the Projects memory so briefs and recaps stay grounded.",
-      "runs": 35,
+      "runs": 36,
       "runsToday": 0,
-      "successRate": 76,
-      "failures": 8,
-      "status": "ok",
-      "lastStartIso": "2026-12-18T20:57:54.000Z",
-      "lastEndIso": "2026-12-18T21:03:00.000Z",
-      "lastExit": 0
+      "successRate": 74,
+      "failures": 9,
+      "status": "error",
+      "lastStartIso": "2026-12-26T21:31:25.000Z",
+      "lastEndIso": "2026-12-26T21:47:30.000Z",
+      "lastExit": 1
     },
     {
       "id": "weekly-calendar-optimizer",
@@ -461,6 +461,70 @@
     }
   ],
   "feed": [
+    {
+      "iso": "2026-12-27T17:00:00.000Z",
+      "date": "2026-12-27",
+      "time": "14:00:00",
+      "kind": "START",
+      "agent": "dashboard-refresh",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-26T21:47:30.000Z",
+      "date": "2026-12-26",
+      "time": "18:47:30",
+      "kind": "END",
+      "agent": "weekly-projects-refresh",
+      "exit": 1
+    },
+    {
+      "iso": "2026-12-26T21:47:30.000Z",
+      "date": "2026-12-26",
+      "time": "18:47:30",
+      "kind": "END",
+      "agent": "weekly-todo-cleanup",
+      "exit": 1
+    },
+    {
+      "iso": "2026-12-26T21:47:29.000Z",
+      "date": "2026-12-26",
+      "time": "18:47:29",
+      "kind": "END",
+      "agent": "todo-cleanup-followup",
+      "exit": 1
+    },
+    {
+      "iso": "2026-12-26T21:31:25.000Z",
+      "date": "2026-12-26",
+      "time": "18:31:25",
+      "kind": "START",
+      "agent": "weekly-todo-cleanup",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-26T21:31:25.000Z",
+      "date": "2026-12-26",
+      "time": "18:31:25",
+      "kind": "START",
+      "agent": "weekly-projects-refresh",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-26T21:15:51.000Z",
+      "date": "2026-12-26",
+      "time": "18:15:51",
+      "kind": "START",
+      "agent": "todo-cleanup-followup",
+      "exit": null
+    },
+    {
+      "iso": "2026-12-26T17:03:31.000Z",
+      "date": "2026-12-26",
+      "time": "14:03:31",
+      "kind": "END",
+      "agent": "dashboard-refresh",
+      "exit": 0
+    },
     {
       "iso": "2026-12-26T17:03:27.000Z",
       "date": "2026-12-26",
@@ -876,70 +940,6 @@
       "kind": "END",
       "agent": "pre-meeting",
       "exit": 0
-    },
-    {
-      "iso": "2026-12-23T14:16:30.000Z",
-      "date": "2026-12-23",
-      "time": "11:16:30",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-23T14:00:28.000Z",
-      "date": "2026-12-23",
-      "time": "11:00:28",
-      "kind": "END",
-      "agent": "pre-meeting",
-      "exit": 0
-    },
-    {
-      "iso": "2026-12-23T14:00:05.000Z",
-      "date": "2026-12-23",
-      "time": "11:00:05",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-23T13:53:13.000Z",
-      "date": "2026-12-23",
-      "time": "10:53:13",
-      "kind": "END",
-      "agent": "post-meeting-followup",
-      "exit": 0
-    },
-    {
-      "iso": "2026-12-23T13:53:02.000Z",
-      "date": "2026-12-23",
-      "time": "10:53:02",
-      "kind": "START",
-      "agent": "post-meeting-followup",
-      "exit": null
-    },
-    {
-      "iso": "2026-12-23T13:46:13.000Z",
-      "date": "2026-12-23",
-      "time": "10:46:13",
-      "kind": "END",
-      "agent": "post-meeting",
-      "exit": 0
-    },
-    {
-      "iso": "2026-12-23T13:46:13.000Z",
-      "date": "2026-12-23",
-      "time": "10:46:13",
-      "kind": "END",
-      "agent": "pre-meeting",
-      "exit": 0
-    },
-    {
-      "iso": "2026-12-23T13:45:52.000Z",
-      "date": "2026-12-23",
-      "time": "10:45:52",
-      "kind": "START",
-      "agent": "pre-meeting",
-      "exit": null
     }
   ],
   "heatmap": [
@@ -958,7 +958,7 @@
       2,
       1,
       0,
-      25,
+      26,
       1,
       1,
       24,
@@ -1118,7 +1118,7 @@
       4,
       0,
       0,
-      19,
+      22,
       0,
       1,
       0,
